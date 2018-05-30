@@ -1,4 +1,5 @@
-# Information about the plos one citation context dataset.
+# Dataset description
+Information about the plos one citation context dataset.
 
 ##Google doc folder with text documents like presentations (only for invited people):
 
