@@ -23,6 +23,6 @@ Additionaly we added classifications from different sources
 | wos_citationcount  | metrics         | citation count from WOS  | WOS             |               |
 
 
-"*" (find more info in: url /topic_modeling/)
+"*" (find topic words and labels  in: <url>/topic_modeling/)
 
  
