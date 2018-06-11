@@ -23,6 +23,6 @@ Additionaly we added classifications from different sources
 | wos_citationcount  | metrics         | citation count from WOS  | WOS             |               |
 
 
-"*" (find more info in:http://193.175.238.110/Scientotextdata/topic_modeling/)
+"*" (find more info in: url /topic_modeling/)
 
  
