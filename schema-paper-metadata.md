@@ -4,7 +4,7 @@ Additionaly we added classifications from different sources
 
 | column             | attribute group | remarks                  | source          | Example       |
 | ------------------ | :--------------:| -------------------------|---------------- |---------------|
-| file_name          | identifier      |                          | nxml (PLOS ONE) |               |
+| filename          | identifier      |                          | nxml (PLOS ONE) |               |
 | doi                | identifier      |                          | nxml (PLOS ONE) |               |
 | pmc                | identifier      |                          | nxml (PLOS ONE) |               |
 | pmid               | identifier      |                          | nxml (PLOS ONE) |               |
@@ -13,15 +13,14 @@ Additionaly we added classifications from different sources
 | article_title      | general         |                          | nxml (PLOS ONE) |               |
 | year               | general         | cleaned                  | nxml (PLOS ONE) |               |
 | abstract           | general         |                          | nxml (PLOS ONE) |               |
-| abstract_kw        | keywords        | keywords extracted from abstract (by Ashraf) based on MAS| abstracts MAS-KW match |
-| keyword_w          | keywords        | keywords from WOS (keyword+)| WOS          |               |
-| keywords_in_papers | keywords        | extracted from papers (only 6 papers contain such information) | nxml (PLOS ONE) ||
-| title_kw           | keywords        | keywords extracted from title (by Ashraf) based on MAS | title MAS-KW match||
-| Discipline         | category        | only 8861 records        | nxml (PLOS ONE) |               |
+| mas_abstract_kw    | keywords        | keywords extracted from abstract (by Ashraf) based on MAS| abstracts MAS-KW match |
+| wos_keyword        | keywords        | keywords from WOS (keyword+)| WOS          |               |
+| mas_title_kw       | keywords        | keywords extracted from title (by Ashraf) based on MAS | title MAS-KW match||
+| pone_discipline    | category        | only 8861 records        | nxml (PLOS ONE) |               |
 | cluster_topic_modeling | category    | clustering based on topic modelling* (by wolf) into 20 groups | gensim ||
-| categories_plosone | category        | Behnam harvested them from PLOS ONE site for each paper | PLOS ONE Website |
-| citationcount_w    | metrics         | citation count from WOS  | WOS             |               |
-
+| pone_categories    | category        | Behnam harvested them from PLOS ONE site for each paper | PLOS ONE Website |
+| wos_citationcount  | metrics         | citation count from WOS  | WOS             |               |
+| mas_discipline     | category        | classifier trained on mas data by Ashraf |  own classifier | |
 
 "*" (find more info in:http://193.175.238.110/Scientotextdata/topic_modeling/)
 
