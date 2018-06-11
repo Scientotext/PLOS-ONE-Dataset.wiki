@@ -2,13 +2,8 @@ This file (metadata.json) contains some extracted information from "front" part 
 
 Additionaly we added classifications from different sources
 
-The http://193.175.238.110/Scientotextdata/metadata.json file is updated.
-
-Now it contains following columns: 
-
 | column             | attribute group | remarks                  | source          | Example       |
 | :----------------: | --------------- | -------------------------|---------------- |---------------|
-| doi                | identifier      |                          | nxml (PLOS ONE) |               |
 | file_name          | identifier      |                          | nxml (PLOS ONE) |               |
 | doi                | identifier      |                          | nxml (PLOS ONE) |               |
 | pmc                | identifier      |                          |  nxml (PLOS ONE)|               |
