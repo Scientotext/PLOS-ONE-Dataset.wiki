@@ -16,6 +16,8 @@ Additionaly we added classifications from different sources
 | wos_keyword        | keywords        | keywords from WOS (keyword+)| WOS          |               |
 | mas_title_kw       | keywords        | keywords extracted from title (by Ashraf) based on MAS | title MAS-KW match||
 | mas_abstract_kw    | keywords        | keywords extracted from abstract (by Ashraf) based on MAS| abstracts MAS-KW match |
+| mas_num_kw_found | keyword_info ||||
+| mas_num_matched_kw | keyword_info ||||
 | mas_discipline     | category        | classifier trained on mas data by Ashraf |  own classifier | |
 | pone_discipline    | category        | only 8861 records        | nxml (PLOS ONE) |               |
 | cluster_topic_modeling | category    | clustering based on topic modelling* (by wolf) into 20 groups | gensim ||
