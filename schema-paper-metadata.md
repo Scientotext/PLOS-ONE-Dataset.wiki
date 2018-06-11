@@ -3,7 +3,7 @@ This file (metadata.json) contains some extracted information from "front" part 
 Additionaly we added classifications from different sources
 
 | column             | attribute group | remarks                  | source          | Example       |
-| :----------------: | --------------- | -------------------------|---------------- |---------------|
+| ---------------- | :--------------:| -------------------------|---------------- |---------------|
 | file_name          | identifier      |                          | nxml (PLOS ONE) |               |
 | doi                | identifier      |                          | nxml (PLOS ONE) |               |
 | pmc                | identifier      |                          |  nxml (PLOS ONE)|               |
