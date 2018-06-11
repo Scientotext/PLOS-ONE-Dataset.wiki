@@ -3,12 +3,12 @@ This file (metadata.json) contains some extracted information from "front" part 
 Additionaly we added classifications from different sources
 
 | column             | attribute group | remarks                  | source          | Example       |
-| ---------------- | :--------------:| -------------------------|---------------- |---------------|
+| ------------------ | :--------------:| -------------------------|---------------- |---------------|
 | file_name          | identifier      |                          | nxml (PLOS ONE) |               |
 | doi                | identifier      |                          | nxml (PLOS ONE) |               |
-| pmc                | identifier      |                          |  nxml (PLOS ONE)|               |
-| pmid               | identifier      |                          |  nxml (PLOS ONE)|               |
-| publisher-id       | identifier      |                          |  nxml (PLOS ONE)|               |
+| pmc                | identifier      |                          | nxml (PLOS ONE) |               |
+| pmid               | identifier      |                          | nxml (PLOS ONE) |               |
+| publisher-id       | identifier      |                          | nxml (PLOS ONE) |               |
 | has_relevant_contexts | general      | a flag for identifying papers which contain most cited bibliographic sources (cited more than 100 times in our corpus) | calculated on citations| |
 | article_title      | general         |                          | nxml (PLOS ONE) |               |
 | year               | general         | cleaned                  | nxml (PLOS ONE) |               |
