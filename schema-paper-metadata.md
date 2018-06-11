@@ -1,4 +1,4 @@
-This file (metadata.json) contains some extracted information from "front" part of papers in the downloaded corpus of PLOS one. It includes information on 184545 documents and includes the following columns:
+This file (<url>/metadata.json) contains some extracted information from "front" part of papers in the downloaded corpus of PLOS one. It includes information on 184545 documents and includes the following columns:
 
 Additionaly we added classifications from different sources
 
