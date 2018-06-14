@@ -21,7 +21,7 @@ Additionaly we added classifications from different sources
 | mas_discipline     | category        | classifier trained on mas data by Ashraf |  own classifier | |
 | pone_discipline    | category        | only 8861 records        | nxml (PLOS ONE) |               |
 | cluster_topic_modeling | category    | clustering based on topic modelling* (by wolf) into 20 groups | gensim ||
-| pone_categories    | category        | Behnam harvested them from PLOS ONE site for each paper | PLOS ONE Website |
+| pone_categories    | category        | Behnam harvested them from PLOS ONE site for each paper [Thesaurus description]: https://github.com/PLOS/plos-thesaurus/blob/develop/README.md| PLOS ONE Website |
 | wos_citationcount  | metrics         | citation count from WOS  | WOS             |               |
 
 
